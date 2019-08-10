@@ -11,6 +11,7 @@ RESPONSABILE:
   * incarichi attivi
   * operatori (che porta alla lista degli operatori, e selezionado un operatore si va al calendario di esso)
   * calendario generale (se lo faremo, seno la home punta alla lista degli operatori, e nel menu ci va il "crea evento generale")
+  * creazione nuovo utente sull'applicazione (utilizzando api di firebase_auth)
   * impostazioni
   * statistiche generali ?
 
