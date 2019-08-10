@@ -8,6 +8,12 @@
 - [ ] creare la visualizzazione dell'evento
    - [ ] adattare l'evento alla griglia degli orari del calendario
    - [ ] creare il dettaglio dell'evento
+- [ ] implementare Firebase
+   - [ ] nella creazione/modifica evento
+   - [ ] nella select dell'operatore
+   - [ ] nel login
+   - [ ] nella creazione nuovo utente
+   - [ ] flag da spuntare di avvenuta lettura/accettazione/terminazione
 
 OPERATORE:
 - [ ] creare vista di visualizzazione dei propri eventi (query)
