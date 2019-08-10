@@ -1,3 +1,4 @@
+* verificare casi di mancanza di connessione!!!
 * lasciare il pallino del profilo che consente di andare a modificare le voci della persona (nome, cognome ecc...)
 * creare backdrop menu sulla sinistra con le seguenti voci:
 OPERATORE:
