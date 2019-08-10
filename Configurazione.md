@@ -1,3 +1,0 @@
-* Flutter
-* Flutter-web
-* Firebase
