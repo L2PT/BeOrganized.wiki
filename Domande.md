@@ -7,3 +7,4 @@ DOMANDE PER VENTU
 * L'errore che ci può essere per considerare libero un impiegato nel futuro (tipo da un lavoro che va dalle 8 alle 12 lo considero libero alle 12:30)?????
 * Calendario generale per il responsabile ha senso? ci sono troppi eventi?  
 * Quando mandiamo le notifiche al responsabile?
+* Esiste un responsabile che è anche operatore?
