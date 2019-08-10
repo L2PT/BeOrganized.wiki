@@ -6,7 +6,7 @@ DOCUMENTAZIONE:
   * [Casi di notifica](https://github.com/johnMinelli/Flutter_organizer-app/wiki/Casi-di-notifica)
   * Codice e flow logico
 * Casi d'uso
-* Domande al cliente
+* [Domande al cliente](https://github.com/johnMinelli/Flutter_organizer-app/wiki/Domande)
 * Configurazione
   * [Flutter](https://github.com/johnMinelli/Flutter_organizer-app/wiki/Flutter-Config)
   * [Flutter-Web](https://github.com/johnMinelli/Flutter_organizer-app/wiki/Web-Config)
