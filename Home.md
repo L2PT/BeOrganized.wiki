@@ -4,5 +4,11 @@ DOCUMENTAZIONE:
   * [Appunti](https://github.com/johnMinelli/Flutter_organizer-app/wiki/Appunti)
   * [Lista TODO](https://github.com/johnMinelli/Flutter_organizer-app/wiki/Appunti)
   * [Casi di notifica](https://github.com/johnMinelli/Flutter_organizer-app/wiki/Casi-di-notifica)
+  * Codice e flow logico
 * Casi d'uso
 * Domande al cliente
+* Configurazione
+  * [Flutter](https://github.com/johnMinelli/Flutter_organizer-app/wiki/Flutter-Config)
+  * [Flutter-Web](https://github.com/johnMinelli/Flutter_organizer-app/wiki/Web-Config)
+  * [Firebase](https://github.com/johnMinelli/Flutter_organizer-app/wiki/Firebase-config)
+
