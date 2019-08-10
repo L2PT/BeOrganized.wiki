@@ -20,3 +20,7 @@ RESPONSABILE:
 - [ ] creare pagina di incarichi attivi con filtro agli eventi attivi
 - [ ] creare vista di modifica del profilo (nome ecc..)
 - [ ] creare pagina di inserimento di un nuovo utente (va creato sia un autenticazione che nella tabella utenti)
+
+NOTIFICHE
+- [ ] creare notifica personalizzata solo per l'operatore selezionato
+
