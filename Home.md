@@ -4,6 +4,7 @@ DOCUMENTAZIONE:
   * [Appunti](https://github.com/johnMinelli/Flutter_organizer-app/wiki/Appunti)
   * [Lista TODO](https://github.com/johnMinelli/Flutter_organizer-app/wiki/Lista-TODO)
   * [Casi di notifica](https://github.com/johnMinelli/Flutter_organizer-app/wiki/Casi-di-notifica)
+  * [Link per imparare flutter](https://github.com/johnMinelli/Flutter_organizer-app/wiki/Learn-Flutter)
   * Codice e flow logico
 * Casi d'uso
 * [Domande al cliente](https://github.com/johnMinelli/Flutter_organizer-app/wiki/Domande)
