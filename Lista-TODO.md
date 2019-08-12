@@ -1,4 +1,5 @@
 - [ ] creare pagina di richiesta scaduta (**Turro**)
+- [X] settare icona app (**Lo**)
 - [ ] creare backdrop (**Turro**, **Gio**)
    - [ ] creare menu per operatori
    - [ ] creare menu per responsabili
