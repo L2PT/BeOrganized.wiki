@@ -12,5 +12,5 @@ DOCUMENTAZIONE:
   * [Flutter](https://github.com/johnMinelli/Flutter_organizer-app/wiki/Flutter-Config)
   * [Flutter-Web](https://github.com/johnMinelli/Flutter_organizer-app/wiki/Web-Config)
   * [Firebase](https://github.com/johnMinelli/Flutter_organizer-app/wiki/Firebase-config)
-  * [Settare icona App](https://github.com/johnMinelli/Flutter_organizer-app/wiki/Firebase-config)
+  * [Settare icona App](https://github.com/johnMinelli/Flutter_organizer-app/wiki/Settare-icona-app)
 
