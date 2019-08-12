@@ -11,7 +11,7 @@
 - [ ] implementare Firebase (**Lo**)
    - [ ] nella creazione/modifica evento
    - [ ] nella select dell'operatore
-   - [ ] nel login
+   - [X] nel login
    - [ ] nella creazione nuovo utente
    - [ ] flag da spuntare di avvenuta lettura/accettazione/terminazione
 
