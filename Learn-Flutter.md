@@ -1,6 +1,6 @@
 * [Documentazione ufficiale](https://flutter.dev/docs)
 * [Progetto di todo list con tutti i pattern](https://fluttersamples.com/)
 * [Implementazioni navigator](https://medium.com/@larsenthomasj/from-flutter-to-flight-3-navigation-8d567d2cb011)
-* [5 Progetti di sapmle per MVP-Navigation](https://github.com/NikitaKozlov/MVP-Navigation)
+* [5 Progetti di sample per MVP-Navigation](https://github.com/NikitaKozlov/MVP-Navigation)
 * [Online builder (non è un gran chè)](https://flutterappbuilder.club/flutter/index.html)
 
