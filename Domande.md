@@ -8,3 +8,4 @@ DOMANDE PER VENTU
 * Calendario generale per il responsabile ha senso? ci sono troppi eventi?  
 * Quando mandiamo le notifiche al responsabile?
 * Esiste un responsabile che è anche operatore?
+* Qual è l'orario utile di lavoro (ad esempio 6-20)? Qual è la minima durata di un evento?
