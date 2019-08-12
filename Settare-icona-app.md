@@ -11,3 +11,8 @@ le righe qui dotto vanno sempre inserite dentro al file .yaml e fanno riferiment
   `image_path_android: "assets/launcher/icon.png"`
   `adaptive_icon_background: "assets/launcher/background.png"`
   `adaptive_icon_foreground: "assets/launcher/foreground.png"`
+
+
+Link alla documentazione online:
+
+[Settare icona in un app Flutter](https://medium.com/@psyanite/how-to-add-app-launcher-icons-in-flutter-bd92b0e0873a)
