@@ -1,20 +1,21 @@
 * verificare casi di mancanza di connessione!!!
 * lasciare il pallino del profilo che consente di andare a modificare le voci della persona (nome, cognome ecc...)
 * creare backdrop menu sulla sinistra con le seguenti voci:
-OPERATORE:
-  * impegni del giorno
-  * incarichi non letti
-  * calendario
-  * impostazioni
-  * lavori completati/statistiche ?
+  OPERATORE:
+    * impegni del giorno
+    * incarichi non letti
+    * calendario
+    * impostazioni
+    * lavori completati/statistiche ?
       
-RESPONSABILE:
-  * incarichi attivi
-  * operatori (che porta alla lista degli operatori, e selezionado un operatore si va al calendario di esso)
-  * calendario generale (se lo faremo, seno la home punta alla lista degli operatori, e nel menu ci va il "crea evento generale")
-  * creazione nuovo utente sull'applicazione (utilizzando api di firebase_auth)
-  * impostazioni
-  * statistiche generali ?
+  RESPONSABILE:
+    * incarichi attivi
+    * operatori (che porta alla lista degli operatori, e selezionado un operatore si va al calendario di esso)
+    * calendario generale (se lo faremo, seno la home punta alla lista degli operatori, e nel menu ci va il "crea evento 
+generale")
+    * creazione nuovo utente sull'applicazione (utilizzando api di firebase_auth)
+    * impostazioni
+    * statistiche generali ?
 
 OPERATORE:
    * sezione dedicata al profilo (stessa del responsabile)
