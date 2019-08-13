@@ -18,6 +18,8 @@ generale")
     * impostazioni
     * statistiche generali ?
 
+***
+
 OPERATORE:
    * sezione dedicata al profilo (stessa del responsabile)
    * pagina profilo (uguale a quella del responsabile dove si possono visalizzare gli incarichi non letti con badge sulla voce) implementato con lista sotto alla voce che si espande.
