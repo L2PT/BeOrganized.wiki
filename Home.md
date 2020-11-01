@@ -1,5 +1,8 @@
-DOCUMENTAZIONE:
+This wiki is primarily aimed at engineers building or making contributions to application.
 
+Here you will find the guide for the main actions you will need
+
+## Index of notable sections 
 * Sviluppo
   * [Appunti](https://github.com/johnMinelli/Flutter_organizer-app/wiki/Appunti)
   * [Lista TODO](https://github.com/johnMinelli/Flutter_organizer-app/wiki/Lista-TODO)
