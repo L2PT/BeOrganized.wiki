@@ -10,10 +10,19 @@ Before to deploy the application, you have to take the following steps:
 
 ## Android Deploy
 In this section there will be steps to release the app in Play Store. For more info [Flutter Android Release](https://flutter.dev/docs/deployment/android)
-* Run this comand - **flutter build appbundle**
+* Run this command - **flutter build appbundle**
 * The result is here - **<-app dir->/build/app/outputs/bundle/release/app.aab.**
 ## iOS Deploy
 ## WEB Deploy
+#### Firebase
+In this section there will be steps to release the app WEB in Firebase. For more info [Flutter WEB Release](https://www.solutelabs.com/blog/flutter-for-web-how-to-deploy-a-flutter-web-app)
+* Run this command - **flutter build web**
+* Execute the command - **firebase login**
+* Execute the command - **firebase init**
+* Choose Firebase **“Hosting”** for Flutter web app when asked for a feature
+* Select an **existing Project**
+* Choose **build/web** as a directory & configure as a single-page app
+* Execute the command - **firebase deploy**
 ## After Deploy
 After to deploy the application, you have to take the following steps:
 * Tagging the version of code with Android Studio
