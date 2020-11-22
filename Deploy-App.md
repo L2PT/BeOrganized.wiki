@@ -12,6 +12,7 @@ Before to deploy the application, you have to take the following steps:
 In this section there will be steps to release the app in Play Store. For more info [Flutter Android Release](https://flutter.dev/docs/deployment/android)
 * Run this command - **flutter build appbundle**
 * The result is here - **<-app dir->/build/app/outputs/bundle/release/app.aab.**
+* Upload appbundle on - **https://play.google.com/console**
 ## iOS Deploy
 ## WEB Deploy
 #### Firebase
