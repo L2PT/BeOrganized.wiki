@@ -14,6 +14,9 @@ In this section there will be steps to release the app in Play Store. For more i
 * The result is here - **<-app dir->/build/app/outputs/bundle/release/app.aab.**
 * Upload appbundle on - **https://play.google.com/console**
 ## iOS Deploy
+In this section there will be steps to release the app in Apple Store. For more info [Flutter Ios Release](https://flutter.dev/docs/deployment/ios)
+*
+*
 ## WEB Deploy
 #### Firebase
 In this section there will be steps to release the app WEB in Firebase. For more info [Flutter WEB Release](https://www.solutelabs.com/blog/flutter-for-web-how-to-deploy-a-flutter-web-app)
