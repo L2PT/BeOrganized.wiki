@@ -15,7 +15,7 @@ In this section there will be steps to release the app in Play Store. For more i
 * Upload appbundle on - **https://play.google.com/console**
 ## iOS Deploy
 In this section there will be steps to release the app in Apple Store. For more info [Flutter Ios Release](https://flutter.dev/docs/deployment/ios)
-*
+* Run this command - **flutter build ios**
 *
 ## WEB Deploy
 #### Firebase
